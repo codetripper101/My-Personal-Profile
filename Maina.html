@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+         <meta charset="UTF-8">
+         <meta name="viewport"
+         content="width=device-width, initial-scale=1.0">
+         <title>My Profile</title>
+         <style>
+            body{
+                background-color: rgb(187, 187, 187);
+                height: 100vh;
+            }
+            h1{
+                color: rgb(0, 0, 0);
+                text-align: center;
+                font-family: Poppins, sans-serif;
+            }
+            p{
+                text-align: center;
+                font: size 22px;
+                font-family: Poppins, sans-serif;
+                
+            }
+             h2{
+                    text-align: center;
+                    font-family: Poppins, sans-serif;
+                }
+                img{
+                    border-radius: 15px;
+                    width: 350px;
+                    height:auto   
+                }
+                form{
+                    background: #f5f8db;
+                    padding: 25px;
+                    border-radius: 15px;
+                    font-family: Poppins, sans-serif;
+                    max-width: 400px;
+                    margin: 40px auto;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 15px;
+                    box-shadow: 0 0px 4 px 15px rgba(0,0,0,0.1)
+                    
+                }
+                .profile{
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    max-width: 1000px;
+                    margin: 40px auto;
+                    padding: 20px;
+                    gap: 40px;
+                }
+                form button{
+                    background: #7c7c7c;
+                    color: aliceblue;
+                    border: none;
+                    padding: 12px;
+                    border-radius: 8px;
+                    cursor: pointer;
+                    transition:cubic-bezier(0.075, 0.82, 0.165, 1);
+                }
+                form button:hover{
+                    background: #333333;
+                }
+         </style>
+         <link rel="stylesheet" href="style.css">
+  </head>
+      <body>
+        <header>
+            <h1>Peter Maina</h1>
+            <p>Graphic & Web Designer</p>
+        </header>
+        <main>
+            <section class="profile">
+                <div class="profile-image">
+                    <img src="Peter Maina.jpg">
+                    </div>
+                    <div class="profile-text">
+                <h2> About Me</h2>
+                <p>Hey There👋My name is Peter Maina.<br>
+                A passionate Graphic Designer and Web Developer.<br>
+                My Design Cataloge rangers from logos, posters,<br>
+                banners, flyers, etc...</p><br>
+                </div>
+            </section>
+            <section>
+                <h2>Contact Me</h2>
+                <form>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name"name="Name required"><br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email"email="Email required"><br>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea><br>
+                    <button type="submit">Submit</button>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>&copy;2025 Peter Maina</p>
+        </footer>
+      </body>
+</html>
